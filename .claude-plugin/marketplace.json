@@ -1,0 +1,27 @@
+{
+  "name": "automatizanoivas",
+  "owner": {
+    "name": "Lopes",
+    "url": "https://github.com/imnotlopes"
+  },
+  "plugins": [
+    {
+      "name": "previa-vitrine",
+      "source": "./plugins/previa-vitrine",
+      "description": "Gera previas de site vitrine para atelie e loja de noiva a partir de dois moldes React + Vite + Tailwind, com identidade validada por contraste, catalogo derivado das fotos e auditoria das armadilhas antes de publicar.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Lopes"
+      },
+      "keywords": [
+        "vitrine",
+        "noiva",
+        "atelie",
+        "vite",
+        "react",
+        "tailwind",
+        "previa"
+      ]
+    }
+  ]
+}

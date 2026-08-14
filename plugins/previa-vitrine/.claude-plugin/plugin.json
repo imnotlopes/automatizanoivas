@@ -1,0 +1,10 @@
+{
+  "name": "previa-vitrine",
+  "description": "Pipeline completo de previa de site vitrine: duplica o molde, troca a identidade com contraste medido, importa e normaliza as fotos, deriva o catalogo e audita as armadilhas conhecidas antes de publicar.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Lopes",
+    "email": "lopesedson226@gmail.com"
+  },
+  "keywords": ["vitrine", "noiva", "atelie", "vite", "react", "tailwind"]
+}
